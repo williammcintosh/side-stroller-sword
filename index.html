@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sword Rush</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Mini side-scroller prototype</p>
+          <h1>Swing your sword and stop the rush.</h1>
+          <p class="lede">
+            Tap the attack button or press <strong>space</strong> to slash enemies as they charge in from the right.
+          </p>
+          <div class="cta-row">
+            <button id="attackButton" class="primary-button">Swing sword</button>
+            <button id="restartButton" class="secondary-button">Restart run</button>
+          </div>
+          <ul class="quick-facts">
+            <li>Simple one-button combat</li>
+            <li>Works with tap or keyboard</li>
+            <li>Score climbs for every clean hit</li>
+          </ul>
+        </div>
+
+        <div class="game-card">
+          <div class="hud">
+            <div>
+              <span class="label">Score</span>
+              <strong id="score">0</strong>
+            </div>
+            <div>
+              <span class="label">Health</span>
+              <strong id="health">3</strong>
+            </div>
+            <div>
+              <span class="label">State</span>
+              <strong id="status">Ready</strong>
+            </div>
+          </div>
+          <canvas id="game" width="960" height="540" aria-label="Sword fighting side scroller"></canvas>
+        </div>
+      </section>
+
+      <section class="info-grid">
+        <article>
+          <h2>How it plays</h2>
+          <p>
+            Your fighter holds the line on the left. Enemies keep coming. Time each sword swing so the blade connects before they reach you.
+          </p>
+        </article>
+        <article>
+          <h2>Controls</h2>
+          <p>
+            <strong>Desktop:</strong> press space.<br />
+            <strong>Phone/tablet:</strong> hit the big swing button.
+          </p>
+        </article>
+        <article>
+          <h2>Goal</h2>
+          <p>
+            Rack up the highest score you can before your health hits zero.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
